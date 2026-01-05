@@ -1,0 +1,199 @@
+[
+{
+"filter_id":1,
+"products":[{
+             "product_id":10,
+             "product_name":"Iron box",
+             "imgSrc":"../image/home1.jpg",
+             "price":1700
+             },
+             {
+             "product_id":11,
+             "product_name":"Hair trimmer",
+             "imgSrc":"../image/home8.jpg",
+             "price":400
+             },
+             {
+             "product_id":13,
+             "product_name":"Bed",
+             "imgSrc":"../image/home9.jpg",
+             "price":20000
+             },
+             {
+             "product_id":14,
+             "product_name":"Sofa",
+             "imgSrc":"../image/home10.jpg",
+             "price":6000
+             },
+             {
+             "product_id":15,
+             "product_name":"Breader",
+             "imgSrc":"../image/home5.jpg",
+             "price":5040
+             },
+             {
+             "product_id":16,
+             "product_name":"Decker",
+             "imgSrc":"../image/home7.jpg",
+             "price":2399
+             }]
+ },
+ {
+ "filter_id":2,
+ "products":[{
+            "product_id":17,
+            "product_name":"Classic fit modern",
+            "imgSrc":"../image/men.jpg",
+            "price":2499
+            },
+            {
+            "product_id":18,
+            "product_name":"Full hand T Shirt",
+            "imgSrc":"../image/men7.jpg",
+            "price":999
+            },
+            {
+            "product_id":19,
+            "product_name":"Black fit",
+            "imgSrc":"../image/men9.jpg",
+            "price":1499
+            },
+            {
+            "product_id":20,
+            "product_name":"Farmal look",
+            "imgSrc":"../image/men4.jpg",
+            "price":799
+            },
+            {
+            "product_id":21,
+            "product_name":"pirate shirt",
+            "imgSrc":"../image/men10.jpg",
+            "price":499
+            },
+            {
+            "product_id":22,
+            "product_name":"Men Watch",
+            "imgSrc":"../image/men12.jpg",
+            "price":3000
+            }]
+            
+ },
+ {
+ "filter_id":3,
+ "products":[{
+             "product_id":23,
+             "product_name":"classic fit",
+             "imgSrc":"../image/woman1.jpg",
+             "price":600
+             },
+             {
+             "product_id":24,
+             "product_name":"white model",
+             "imgSrc":"../image/woman2.jpg",
+             "price":500
+             },
+             {
+             "product_id":25,
+             "product_name":"Women Salwar",
+             "imgSrc":"../image/woman3.jpg",
+             "price":1000
+             },
+             {
+             "product_id":26,
+             "product_name":"Women Watch",
+             "imgSrc":"../image/woman.8.jpg",
+             "price":3000
+             },
+             {
+             "product_id":27,
+             "product_name":"Heels",
+             "imgSrc":"../image/woman6.jpg",
+             "price":1500
+             },
+             {
+             "product_id":28,
+             "product_name":"Women Bag",
+             "imgSrc":"../image/woman7.jpg",
+             "price":600
+             }]
+ },
+ {
+ "filter_id":4,
+ "products":[{
+              "product_id":29,
+              "product_name":"Chicken geravi",
+              "imgSrc":"../image/food1.jpg",
+              "price":100 
+              },
+              {
+              "product_id":30,
+              "product_name":"Idli",
+              "imgSrc":"../image/food2.jpg",
+              "price":67
+              },
+              {
+              "product_id":31,
+              "product_name":"burger",
+              "imgSrc":"../image/food7.jpg",
+              "price":140
+              },
+              {
+              "product_id":32,
+              "product_name":"Dosa",
+              "imgSrc":"../image/food5.jpg",
+              "price":99
+              },
+              {
+              "product_id":33,
+              "product_name":"Fruits ",
+              "imgSrc":"../image/food6.jpg",
+              "price":79
+              },
+              {
+              "product_id":34,
+              "product_name":"Sweet",
+              "imgSrc":"../image/food8.jpg",
+              "price":60
+              }]
+ },
+ {
+ "filter_id":5,
+ "products":[{
+              "product_id":35,
+              "product_name":"Psychology of money",
+              "imgSrc":"../image/book1.jpg",
+              "price":999
+              },
+              {
+              "product_id":36,
+              "product_name":"T with P",
+              "imgSrc":"../image/book2.jpg",
+              "price":199
+              },
+              {
+              "product_id":37,
+              "product_name":"Cafe with no name",
+              "imgSrc":"../image/book7.jpg",
+              "price":599
+              },
+              {
+              "product_id":38,
+              "product_name":"Another life",
+              "imgSrc":"../image/book4.jpg",
+              "price":499
+              },
+              {
+              "product_id":39,
+              "product_name":"name of book",
+              "imgSrc":"../image/book6.jpg",
+              "price":363
+              },
+              {
+              "product_id":40,
+              "product_name":"OSHO",
+              "imgSrc":"../image/book8.jpg",
+              "price":399
+              }]
+ 
+}
+]
